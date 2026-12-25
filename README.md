@@ -7,7 +7,6 @@
 ## 下载安装
 
 前往 [Releases](../../releases/latest) 下载 `HiddenGym-Setup-1.0.0.exe`，双击安装即可。
-国内下载：123云盘 <[你的分享链接](https://4008128671.share.123pan.cn/123pan/rMuxwh-oj1f3?pwd=PqeX#)>（提取码 PqeX）。若 GitHub 下载慢可用这个；微信里直接点网盘链接会被拦，请复制到浏览器打开。
 
 - 系统要求：Windows 10 / 11（64 位）
 - 首次运行如提示「未知发布者」，点「更多信息 → 仍要运行」（个人免费工具未购买代码签名证书）
